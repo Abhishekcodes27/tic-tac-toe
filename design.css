@@ -172,17 +172,18 @@
 }
 
 @mediaquery(max-height:600px){
- .box7 {
+ .boss{
+display: flex;     
 margin-right: 30px;
   width: 10px;   
    }   
- .box8 {
+/*.box8 {
 margin-right: 30px;
  width: 10px;   
    }   
  .box9 {
 margin-right: 30px;
  width: 10px;   
-   }   
+   } */  
 
 }
