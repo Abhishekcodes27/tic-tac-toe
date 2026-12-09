@@ -172,8 +172,7 @@
 }
 
 @mediaquery(max-height:600px){
- .boss{
-display: flex;     
+ .boss{    
 margin-right: 30px;
   width: 10px;   
    }   
