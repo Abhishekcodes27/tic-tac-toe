@@ -172,7 +172,14 @@
 }
 
 @mediaquery(max-height:600px){
- .gif {
-  transform: translateY(-30px);   
- }   
+ .box7 {
+margin-right: 30px;
+   }   
+ .box8 {
+margin-right: 30px;
+   }   
+ .box9 {
+margin-right: 30px;
+   }   
+
 }
