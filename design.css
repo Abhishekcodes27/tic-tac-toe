@@ -7,7 +7,7 @@
 
 .title {
     text-align: center;
-    font-size: 20px;
+    font-size: 30px;
     margin: 10px 0;
 }
 
@@ -45,12 +45,13 @@
 .gif {
     display: flex;
     justify-content: center;
-    margin-top: 20px;
+    /*margin-top: 20px;*/
 }
 
 .gif iframe {
     pointer-events: none;
-    max-width: 100%;
+    /*max-width: 100%;*/
+    margin-right: 20px;
 }
 
 /* Mobile */
